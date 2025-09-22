@@ -13,10 +13,12 @@ def analyze_md_data(filepath):
     data = {
         'time': np.linspace(0, 100, 10),
         'property_A': np.random.rand(10),
-        'property_B': np.random.rand(10) * 10
+        'property_B': np.random.rand(10) * 10,
+        'diffusion_coefficient': np.random.uniform(0.5, 2.0, 10),
+        'order_parameter': np.random.uniform(0.6, 0.9, 10)
     }
     df = pd.DataFrame(data)
-    print("Generated synthetic analysis results:")
+    print("Generated synthetic analysis results with new fluidity metrics:")
     print(df.head())
     return df
 
